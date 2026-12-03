@@ -1,0 +1,9 @@
+name: prt-caller
+on:
+  pull_request:
+    types: [opened, labeled]
+  merge_group:
+permissions: {}
+jobs:
+  call:
+    uses: ./.github/workflows/prt-reusable.yml

@@ -1,0 +1,16 @@
+name: prt-bot
+on:
+  pull_request_target:
+    types: [opened, labeled]
+  workflow_run:
+    workflows: [prt-bot-review]
+    types: [requested]
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"

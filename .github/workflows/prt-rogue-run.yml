@@ -1,0 +1,11 @@
+name: prt-rogue-run
+on:
+  workflow_run:
+    workflows: [prt-bot-review]
+    types: [requested]
+permissions: {}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"
